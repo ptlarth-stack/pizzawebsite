@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tony's Pizzeria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Tony's Pizzeria</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Welcome to Tony's Pizzeria</h1>
+        <p>Fresh ingredients, authentic flavors, delivered hot!</p>
+        <a href="#menu" class="btn">View Menu</a>
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x200?text=Margherita+Pizza" alt="Margherita Pizza">
+                <h3>Margherita Pizza</h3>
+                <p>Tomato sauce, mozzarella, basil. $12</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x200?text=Pepperoni+Pizza" alt="Pepperoni Pizza">
+                <h3>Pepperoni Pizza</h3>
+                <p>Pepperoni, cheese, tomato sauce. $14</p>
+            </div>
+            <div class="menu-item">
+                <img src="https://via.placeholder.com/300x200?text=Veggie+Pizza" alt="Veggie Pizza">
+                <h3>Veggie Pizza</h3>
+                <p>Bell peppers, onions, olives, mushrooms. $13</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Established in 1995, Tony's Pizzeria has been serving the best wood-fired pizzas in town. We use only the freshest ingredients and traditional recipes passed down through generations.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Address: 123 Pizza Lane, Flavor Town, USA</p>
+        <p>Phone: (555) 123-4567</p>
+        <p>Email: info@tonyspizzeria.com</p>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Tony's Pizzeria. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
